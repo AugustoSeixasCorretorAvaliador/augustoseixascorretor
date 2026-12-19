@@ -126,7 +126,7 @@ window.IMOVEIS_SEED = [
     "title": "Imóvel comercial à venda no Largo do Marrão, 151 m²",
     "type": "Imóvel Comercial",
     "neighborhood": "Largo do Marrão",
-    "price": "1.250.000,00",
+    "price": "990.000,00",
     "condo": "",
     "iptu": "450,00",
     "area": "151 m²",
@@ -140,7 +140,7 @@ window.IMOVEIS_SEED = [
       "Em frente à Caixa Econômica Federal"
     ],
     "images": [
-      "assets/imoveis/largo-marrao-1250000.jpeg"
+      "assets/imoveis/largo-marrao-990000.jpeg"
     ]
   },
   {
